@@ -1,0 +1,81 @@
+# Business Data Analysis Using SQL
+
+## Project Overview
+This project focuses on analyzing retail business data using SQL. The main objective is to explore sales, profit, customers, products and regional performance to identify useful business insights.
+
+## Internship
+Codomax Digital Solutions – Data Science Internship
+
+## Tools and Technologies
+- MySQL
+- SQL
+- MySQL Workbench
+- Visual Studio Code
+- Git and GitHub
+
+## Dataset
+Sample Superstore Dataset
+
+The dataset contains retail business information, including:
+- Order details
+- Customer information
+- Product categories
+- Sales and profit
+- Regions and segments
+- Discounts and quantities
+
+## Project Structure
+
+```text
+Week-3-Business-Data-Analysis-Using-SQL/
+│
+├── dataset/
+│   └── Sample - Superstore.csv
+│
+├── sql_scripts/
+│   ├── 01_create_tables.sql
+│   ├── 02_data_import.sql
+│   ├── 03_data_exploration.sql
+│   ├── 04_basic_queries.sql
+│   ├── 05_aggregate_queries.sql
+│   ├── 06_joins.sql
+│   └── 07_business_analysis.sql
+│
+└── README.md
+```
+
+## SQL Concepts Covered
+
+1. Database and table creation
+2. Data importing
+3. Data exploration
+4. SELECT, WHERE and ORDER BY
+5. DISTINCT and LIMIT
+6. Aggregate functions – SUM, AVG, COUNT, MIN and MAX
+7. GROUP BY and HAVING
+8. INNER JOIN, LEFT JOIN and RIGHT JOIN
+9. Date functions
+10. Business data analysis
+
+## Business Questions Answered
+
+- What are the total sales and total profit?
+- Which region generates the highest sales?
+- Which product category generates the highest profit?
+- Which products have the highest sales?
+- Which customers generate the most revenue?
+- What are the monthly sales trends?
+- Which products generate negative profit?
+- What is the profit margin by category?
+
+## Key Learning Outcomes
+
+- Learned to retrieve and filter business data using SQL.
+- Practiced aggregate functions and grouping.
+- Understood relationships between tables using JOIN operations.
+- Analyzed sales and profit performance.
+- Developed practical SQL problem-solving skills.
+
+## Conclusion
+
+This project provided practical experience in using SQL to analyze retail business data and extract meaningful business insights.\
