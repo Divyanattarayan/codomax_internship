@@ -27,21 +27,18 @@ The dataset contains retail business information, including:
 ## Project Structure
 
 ```text
-Week-3-Business-Data-Analysis-Using-SQL/
+codomax_internship/
 │
-├── dataset/
-│   └── Sample - Superstore.csv
-│
-├── sql_scripts/
+├── codomax internship3/
 │   ├── 01_create_tables.sql
 │   ├── 02_data_import.sql
 │   ├── 03_data_exploration.sql
 │   ├── 04_basic_queries.sql
 │   ├── 05_aggregate_queries.sql
 │   ├── 06_joins.sql
-│   └── 07_business_analysis.sql
-│
-└── README.md
+│   ├── 07_business_analysis.sql
+│   ├── Readme
+│   └── Sample - Superstore.csv
 ```
 
 ## SQL Concepts Covered
